@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Test-Path C:\\\\personalproject\\\\postgres; \\(Get-ChildItem C:\\\\personalproject\\\\postgres -Force\\).Count)",
+      "PowerShell(Get-Content *)",
+      "PowerShell(& \"C:\\\\personalproject\\\\postgres\\\\.tools\\\\decode-drawio.ps1\" -Path \"C:\\\\Users\\\\srivatsan.n\\\\Downloads\\\\diagrams\\\\01\\\\03.drawio\" 2>&1 | Select-Object -First 50)",
+      "PowerShell(powershell -ExecutionPolicy Bypass -File \"C:\\\\personalproject\\\\postgres\\\\.tools\\\\decode-drawio.ps1\" -Path \"C:\\\\Users\\\\srivatsan.n\\\\Downloads\\\\diagrams\\\\01\\\\03.drawio\" 2>&1 | Select-Object -First 80)"
+    ]
+  }
+}
